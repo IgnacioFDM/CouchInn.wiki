@@ -7,3 +7,9 @@
 
 ### Cuestionario
 [Link (PDF)](https://drive.google.com/open?id=0B60O5Az3xw1ZSF9RUHlXZmVrWnc)
+
+
+
+### Archivos .rtf
+[Link (Drive)](
+https://drive.google.com/file/d/0B60O5Az3xw1ZMFpodHpLQ21VWjQ/view)
