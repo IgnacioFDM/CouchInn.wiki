@@ -8,7 +8,8 @@
 ### Cuestionario
 [Link (PDF)](https://drive.google.com/open?id=0B60O5Az3xw1ZSF9RUHlXZmVrWnc)
 
-
+### PGP
+[Link (PDF)](https://drive.google.com/file/d/0Bz_16d_u89wbNkUxZl9IWEU4WlU/view?pli=1)
 
 ### Archivos .rtf
 [Link (Drive)](
