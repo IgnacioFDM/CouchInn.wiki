@@ -2,8 +2,11 @@
 ### SRS IEEE 830
 [Link (PDF)](https://drive.google.com/open?id=0B60O5Az3xw1ZWWl3MFVYRlhzS28)
 
-### Entrevista
+### 1era Entrevista
 [Link (PDF)](https://drive.google.com/open?id=0B60O5Az3xw1ZSmtnNnJvLTRsa0E)
+
+### 2da Entrevista
+[Link (PDF)](https://drive.google.com/file/d/0Bz_16d_u89wbQzd1MFhfSllsclU/view?usp=sharing)
 
 ### Cuestionario
 [Link (PDF)](https://drive.google.com/open?id=0B60O5Az3xw1ZSF9RUHlXZmVrWnc)
