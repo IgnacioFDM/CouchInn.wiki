@@ -1,12 +1,12 @@
-## 2015-10-27
+## 2015-10-28
 ### SRS IEEE 830
 [Link (PDF)](https://drive.google.com/file/d/0Bz_16d_u89wbUnhGRklnTm9mMVk/view?usp=sharing)
 
 ### 1era Entrevista
-[Link (PDF)](https://drive.google.com/open?id=0B60O5Az3xw1ZSmtnNnJvLTRsa0E)
+[Link (PDF)](https://drive.google.com/file/d/0Bz_16d_u89wbQ2lSRmEyTEctazA/view?usp=sharing)
 
 ### 2da Entrevista
-[Link (PDF)](https://drive.google.com/file/d/0Bz_16d_u89wbQzd1MFhfSllsclU/view?usp=sharing)
+[Link (PDF)](https://drive.google.com/file/d/0Bz_16d_u89wbdnNCSWI1dk9CUGM/view?usp=sharing)
 
 ### Cuestionario
 [Link (PDF)](https://drive.google.com/open?id=0B60O5Az3xw1ZSF9RUHlXZmVrWnc)
