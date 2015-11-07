@@ -14,7 +14,7 @@
 ### PGP
 [Link (PDF)](https://drive.google.com/file/d/0Bz_16d_u89wbNkUxZl9IWEU4WlU/view?pli=1)
 
-### Gestión de Riesgos
+### PGP Anexo Administración del Tratamiento de Riesgos
 [Link (PDF)](https://drive.google.com/file/d/0B60O5Az3xw1ZVVU5TWpQOWV4VVE/view?usp=sharing)
 ### Diseño de Interfaces
 [Link (PDF)](https://drive.google.com/file/d/0B60O5Az3xw1ZMkg3N01tRDA0b2M/view?usp=sharing)
