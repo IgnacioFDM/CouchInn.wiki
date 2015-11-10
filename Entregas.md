@@ -6,7 +6,7 @@
 [Link (PDF)](https://drive.google.com/file/d/0Bz_16d_u89wbQ2lSRmEyTEctazA/view?usp=sharing)
 
 ### 2da Entrevista
-[Link (PDF)](https://drive.google.com/file/d/0Bz_16d_u89wbdnNCSWI1dk9CUGM/view?usp=sharing)
+[Link (PDF)](https://drive.google.com/file/d/0B60O5Az3xw1ZVUtWSEVqUGh4ZWs/view?usp=sharing)
 
 ### Cuestionario
 [Link (PDF)](https://drive.google.com/open?id=0B60O5Az3xw1ZSF9RUHlXZmVrWnc)
