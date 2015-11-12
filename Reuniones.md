@@ -46,7 +46,7 @@ La distribución de tareas, el desempeño de los desarrolladores, la colaboraci�
 Ahora que conocemos mejor el funcionamiento de Ruby, la forma de trabajar de Ruby on Rails y el uso de Git, creemos que el próximo Sprint contará con una etapa de desarrollo más eficiente. Consideramos también que algunos miembros del equipo no supimos hacer el mejor uso posible del tiempo del Sprint, aspecto sobre el cuál se pondrá énfasis en los próximos Sprints.
 
 
-# 28/10/15: Comienzo del Segundo Sprint
+# 11/11/15: Comienzo del Segundo Sprint
 
 Comenzó la segunda etapa de Desarrollo. Con ella se designó al nuevo Scrum Master (Ignacio De Michiel) y se llevó a cabo la Planificación correspondiente a las historias de usuario a desarrollar en este Sprint. 
 
