@@ -1,0 +1,52 @@
+# 28/10/15: Comienzo del Primer Sprint  
+
+Se dio comienzo al proyecto de desarrollo del sistema _CouchInn_, solicitado por Angélica y Marcelo, fundadores del blog que funciona bajo el mismo nombre. Para ello se presentó la Pila de Producto para que el Cliente, en este caso Angélica, decida qué historias de usuario deberíamos implementar este Sprint. Luego se dio lugar a la Planificación, en la que cada miembro del equipo de Desarrollo en conjunto con el Cliente puntuó cada historia de usuario hasta convenir los puntos de complejidad correspondientes a cada tarea, para hacer una distribución lo más equitativa posible. Se designó como Scrum Master para este período al integrante Santiago Levy.  
+
+
+## Scrum Diarios  
+
+### 2/11/15  
+
+####¿Qué se hizo?  
+Se establecieron las bases de trabajo y se llevó a cabo el proceso de instalación y puesta a punto de los sistemas de los integrantes de _418: I'm a Teapot_ para que puedan comenzar el desarrollo del sistema.  
+
+
+####¿Qué se va a hacer?  
+Se comenzará el desarrollo de las distintas historias de usuario correspondientes a cada integrante del equipo de desarrollo.  
+
+
+####¿En qué podemos mejorar?  
+En _418:  I'm a Teapot_ estamos comprometidos con este trabajo, por lo que a medida que avancemos en el proceso de desarrollo y nos enfrentemos a distintas adversidades encontraremos la mejor forma de sortearlas.  
+
+
+### 9/11/15  
+
+####¿Qué se hizo?  
+En los días pasados una parte del equipo de Desarrollo culminó el desarrollo de las historias de usuario que les correspondían, mientras que otras de las historias siguen en proceso de desarrollo.  
+
+
+####¿Qué se va a hacer?  
+Se finalizarán las historias de usuario pendientes en la medida en que sea posible para cumplir con el compromiso asumido en este primer Sprint.  
+
+
+####¿En qué podemos mejorar?  
+Creemos que en general el desarrollo en sí no presentó complicaciones muy relevantes, pero esperamos poder hacer un uso más eficiente del período en general en futuros Sprints.   
+
+
+## 11/11/15: Finalización del Primer Sprint  
+
+En el día de la fecha se dio por finalizado el Primer Sprint del Desarrollo de CouchInn. Se hizo la demostración correspondiente en presencia de Angélica Pickles -Cofundadora de CouchInn-, quién verificó el funcionamiento deseado de las historias de usuario implementadas en el Sprint, aprobando aquellas que cumplieron con sus expectativas y rechazando las que todavía deben ser trabajadas. Con la finalización del Primer Sprint, se procede a la redistribución de roles del equipo, siendo designado como nuevo Scrum Master el integrante Ignacio De Michiel, mientras que Santiago Levy (Scrum Master del Primer Sprint) y Ramiro Romero serán Desarrolladores.
+
+### ¿Qué cosas fueron bien en este Sprint?
+La distribución de tareas, el desempeño de los desarrolladores, la colaboración de los mismos cuando surgía alguna duda respecto a un aspecto de la codifiación del sistema, la aprobación de numerosas tareas, el hecho de que las únicas tareas rechazadas simplemente tengan pocos detalles incorrectos, y el uso óptimo de las tecnologías provistas y utilizadas, permitieron que consideremos el Sprint generalmente satisfactorio.
+
+
+### ¿Qué se podría mejorar?
+
+Ahora que conocemos mejor el funcionamiento de Ruby, la forma de trabajar de Ruby on Rails y el uso de Git, creemos que el próximo Sprint contará con una etapa de desarrollo más eficiente. Consideramos también que algunos miembros del equipo no supimos hacer el mejor uso posible del tiempo del Sprint, aspecto sobre el cuál se pondrá énfasis en los próximos Sprints.
+
+
+# 28/10/15: Comienzo del Segundo Sprint
+
+Comenzó la segunda etapa de Desarrollo. Con ella se designó al nuevo Scrum Master (Ignacio De Michiel) y se llevó a cabo la Planificación correspondiente a las historias de usuario a desarrollar en este Sprint. 
+
