@@ -50,3 +50,28 @@ Ahora que conocemos mejor el funcionamiento de Ruby, la forma de trabajar de Rub
 
 Comenzó la segunda etapa de Desarrollo. Con ella se designó al nuevo Scrum Master (Ignacio De Michiel) y se llevó a cabo la Planificación correspondiente a las historias de usuario a desarrollar en este Sprint. 
 
+### 2015-11-18
+
+####¿Qué se hizo?  
+Santiago trabajó con la publicación de Couches. Ramiro trabajó en la finalización del sistema de tipos de couches. Ignacio se encargó de solucionar errores que quedaron del primer sprint relacionados al registro y cuentas.
+
+
+####¿Qué se va a hacer?  
+Se finalizará lo que se esta trabajando. Se probará el sistema de mails y cada uno tomará historias del backlog para continuar.
+
+
+####¿En qué podemos mejorar?  
+Creemos que en general el desarrollo en sí no presentó complicaciones muy relevantes, pero se dieron algunas interacciones no deseadas entre cambios nuevos con historias de otros desarrolladores.
+
+### 2015-23-18
+
+####¿Qué se hizo?  
+Santiago continuo trabajando con la publicación de Couches. Ramiro finalizó el aspecto funcional del sistema de reservas. Ignacio implementó la busqueda, filtrado por categorías, y realizo cambios estéticos.
+
+
+####¿Qué se va a hacer?  
+Se finalizará lo que se esta trabajando, se probaran los trabajos hechos. Queda pendiente la mejora gráfica de muchas secciones que si bien funcionales, necesitan mejor estética.
+
+
+####¿En qué podemos mejorar?  
+No se presentaron problemas graves. Se dieron retrasos y faltas debido a ciertas stories que no se cumplieron y las stories de otro desarrollador dependian de la finalización de las primeras.
