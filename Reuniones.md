@@ -75,3 +75,7 @@ Se finalizará lo que se esta trabajando, se probaran los trabajos hechos. Queda
 
 ####¿En qué podemos mejorar?  
 No se presentaron problemas graves. Se dieron retrasos y faltas debido a ciertas stories que no se cumplieron y las stories de otro desarrollador dependian de la finalización de las primeras.
+
+# 25/11/15: Comienzo del Segundo Sprint
+
+Comienza el tercer y último sprint, a cargo de Ramiro. Durante la demostración del producto, se presentaron correcciones a  hacer con respecto a lo relacionado con el manejo de reserva, específicamente, el tratamiento de la superposición de fechas.
