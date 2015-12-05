@@ -76,6 +76,19 @@ Se finalizará lo que se esta trabajando, se probaran los trabajos hechos. Queda
 ####¿En qué podemos mejorar?  
 No se presentaron problemas graves. Se dieron retrasos y faltas debido a ciertas stories que no se cumplieron y las stories de otro desarrollador dependian de la finalización de las primeras.
 
-# 25/11/15: Comienzo del Segundo Sprint
+# 25/11/15: Comienzo del tercer Sprint
 
 Comienza el tercer y último sprint, a cargo de Ramiro. Durante la demostración del producto, se presentaron correcciones a  hacer con respecto a lo relacionado con el manejo de reserva, específicamente, el tratamiento de la superposición de fechas.
+
+### 2015-11-30
+####¿Qué se hizo?
+A esta altura ya se corrigieron las funcionalidades rechazadas del sprint anterior. Santiago terminó la funcionalidad que permite a un usuario ver en los hospedajes en cuales estuvo. Ramiro comenzó a trabajar sobre la calificación entre usuarios. 
+####¿Qué se va a hacer?
+Se continuará con el desarrollo normal de las demás historias ya que no se presentó ningún inconveniente mayor.
+####¿En qué podemos mejorar? 
+Habría sido conveniente pensar algunas cosas a nivel de los modelos más de antemano. Se ha necesitado hacer cambios en algunos modelos que como consecuencia llevaron a tener que readaptar otras secciones del código acordemente.
+### 2015-12-5
+####¿Qué se hizo?
+Ramiro terminó de implementar el sistema de calificaciones entre usuarios, optando por abandonar la gema “ratyrate” que no se adaptaba al contexto del problema.
+####¿Qué se va a hacer?
+Todavía queda por terminar el sistema de calificación a publicaciones, y la funcionalidad que permite al administrador ver las ganancias dadas por la suscripción de usuarios Premium.
